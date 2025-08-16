@@ -1,0 +1,15 @@
+#boxes .card{
+    min-height: 260px;
+}
+
+#instructors img{
+    width: 130px;
+    background-color: hsl(60, 7%, 83%);
+}
+
+/* Breakpoint for meduim screen */
+@media(min-width:768px){
+    .news-input{
+        width: 40;
+    }
+}
